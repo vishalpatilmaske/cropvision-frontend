@@ -10,3 +10,6 @@ dist/
 .DS_Store
 .vscode/
 .idea/
+
+# macOS AppleDouble metadata (external drives)
+._*
